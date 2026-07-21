@@ -1,0 +1,12 @@
+[project]
+name = "crewai-agentic-codes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10.0"
+dependencies = [
+    "crewai>=0.201.1",
+    "crewai-tools>=0.75.0",
+    "dotenv>=0.9.9",
+    "python-docx>=1.2.0",
+]
